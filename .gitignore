@@ -1,0 +1,9 @@
+.env
+*.pyc
+__pycache__/
+*.log
+~/.carrier-ops/
+
+# Frontend build artifacts (do not commit)
+client-dashboard/node_modules/
+client-dashboard/.next/
